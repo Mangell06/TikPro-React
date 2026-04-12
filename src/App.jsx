@@ -7,7 +7,6 @@ function App() {
     { name: "Miguel", password: "!Lolmillon303" },
   ]);
   const [nowUser, setNowUser] = useState(null);
-  console.log(nowUser);
   return (
     <>
       {!nowUser && (
